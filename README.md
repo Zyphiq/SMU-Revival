@@ -2,16 +2,16 @@
 
 # 🕷️ SMU REVIVAL
 
-### SPIDER-MAN UNLIMITED • VERSION 1.0.3
+### SPIDER-MAN UNLIMITED • VERSION 1.0.8
 
 **Welcome back, Webhead!**
 
-[![Version](https://img.shields.io/badge/VERSION-1.0.3-D62828?style=for-the-badge)](https://github.com/Zyphiq/SMU-Revival/releases/latest)
+[![Version](https://img.shields.io/badge/VERSION-1.0.8-D62828?style=for-the-badge)](https://github.com/Zyphiq/SMU-Revival/releases/latest)
 ![Platform](https://img.shields.io/badge/PLATFORM-iOS-181717?style=for-the-badge&logo=apple&logoColor=white)
 ![Offline](https://img.shields.io/badge/GAMEPLAY-OFFLINE-238636?style=for-the-badge)
 ![Price](https://img.shields.io/badge/PRICE-FREE-2563EB?style=for-the-badge)
 
-[![Latest Release](https://img.shields.io/badge/LATEST_RELEASE-DOWNLOAD-D62828?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyphiq/SMU-Revival/releases/latest)
+[![Latest release](https://img.shields.io/badge/LATEST_RELEASE-DOWNLOAD-D62828?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyphiq/SMU-Revival/releases/latest)
 [![Discord](https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/QVT6n9EQzE)
 [![Telegram](https://img.shields.io/badge/JOIN-TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+7LEkiZu2_TMzYjMx)
 [![Ko-fi](https://img.shields.io/badge/SUPPORT-KO--FI-FF6433?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/zyphiq)
@@ -24,313 +24,184 @@
 
 ## 🕸️ About SMU Revival
 
-When Gameloft shut down the official servers, Spider-Man Unlimited became unplayable.
+Spider-Man Unlimited stopped working when its official servers closed. **SMU Revival** is an unofficial fan restoration that brings its characters, missions and worlds back to iPhone and iPad, with offline gameplay and local saves.
 
-**SMU Revival brings Spider-Man Unlimited back to iOS as an offline fan restoration.**
+Explore Story Mode, return to Symbiote World and World 2099, recruit your favorite Spider-Men and replay historical events. The project combines surviving Gameloft assets with carefully identified reconstructions and a separate collection of custom costumes.
 
-Explore the original worlds, recruit Spider Men, complete missions, collect characters and experience historical events again.
+**SMU Revival is free.** You do not need a game account, the original servers, ads or paid purchases to play.
 
-No game account, active game server, advertisements or mandatory purchases are required.
-
-The project combines recovered Gameloft content with carefully documented reconstructions and optional new characters.
-
-## 🆕 What's New in V1.0.3
-
-Following our first public release, players reported problems with Team Power, purchases and several character models.
-
-This update addresses those reports and adds more choices to the CUSTOM portal.
-
-### ⚡ Team Power Restored
-
-**The Team Power value no longer needs to remain stuck at 4.1.**
-
-Previously, many players noticed that their displayed Team Power stayed at 4.1 even after recruiting and upgrading stronger Spider Men.
-
-The issue came from an inventory power total that stopped updating after the tutorial.
-
-The correction uses **Gameloft's original 5.0 power progression data**, rather than an invented balancing system.
-
-- Team Power is calculated from the player's character collection.
-- Recruiting and levelling characters contribute to collection power.
-- The strongest owned copy of each costume is used to prevent duplicate counting.
-- Mission power requirements retain their original 5.0 values.
-- Existing save data is preserved.
-
-This restores the intended progression for missions that require increasingly powerful collections.
-
-### 💰 Power Up Purchases With Vials
-
-Power up purchases using Vials have been restored.
-
-Players can use their earned Vials to purchase supported gameplay power ups again.
-
-### 🕷️ Corrected Spider Man Models
-
-Several Spider Men were displaying web wings that their original suits were never supposed to have.
-
-This happened because numerous costumes shared a body model containing the Homecoming style wings.
-
-**V1.0.3 restores the original Gameloft wingless body for affected regular characters.**
-
-Affected suits include:
-
-- Amazing Spider Man
-- Iron Spider
-- Superior Spider Man
-- Cosmic Spider Man
-- Future Foundation
-- House of M
-- Secret War
-- Big Time
-- Miles Morales
-- Modern Scarlet Spider
-- Aracnido Jr.
-- Symbiote Spider Man
-
-The correction applies across their affected rarities.
-
-**Dusk and Homecoming retain their original web wings.**
-
-Previously recruited characters are retained. Their appearance changes to use the corrected body model.
-
-### 🦇 Four New Web Wings Characters
-
-For players who enjoyed the winged designs, we have added four alternate versions to the CUSTOM portal.
-
-| New CUSTOM character | Original suit |
-| --- | --- |
-| **WEB WINGS HOUSE OF M** | House of M |
-| **WEB WINGS MILES MORALES** | Miles Morales |
-| **WEB WINGS SECRET WAR** | Secret War |
-| **WEB WINGS BIG TIME (SONIC)** | Big Time Sonic |
-
-These characters retain their corresponding original suit designs and abilities while using the winged body.
-
-The CUSTOM portal now contains **five characters**, including CUSTOM TASM 1.
-
-Each currently has an equal **20% recruitment chance**.
-
----
-
-## 🎮 What's Included in SMU Revival
+## 🎮 Everything Included in V1.0.8
 
 <div align="center">
 
-| **39** | **32** | **3** |
-| :---: | :---: | :---: |
-| Recovered original characters | Historical and reconstructed events | World 2099 chapters |
+| **39** | **37** | **3** | **9** |
+| :---: | :---: | :---: | :---: |
+| Recovered original character records | Historical and reconstructed events | World 2099 chapters | CUSTOM portal costumes |
 
 </div>
 
-### 🌆 Restored Worlds and Gameplay
+### 🌆 Playable Worlds and Events
 
-- **Story Mode:** Return to the original campaign and progress through its missions.
-- **Symbiote World:** Explore the restored Symbiote campaign and encounter Venom.
-- **World 2099:** Play all three restored chapters.
-- **Offline gameplay:** Play without a connection to the original Gameloft servers.
-- **Local progression:** Save your collection, missions and progress on your device.
-- **Character upgrades:** Recruit, level up, rank up and synthesize your Spider Men.
-- **Restored encounters:** Experience returning bosses, environments and gameplay assets.
+- **Story Mode**, including the original campaign missions and power requirements.
+- **Symbiote World**, with restored gameplay, locations and boss encounters.
+- **World 2099**, including all three chapters.
+- **37 historical and reconstructed Events**, with original banners, objectives and milestone rewards wherever recovered.
+- Returning encounters featuring **Venom, Red Goblin and Thanos**, along with restored enemy models and effects.
+- Offline gameplay, recruiting, ranking up, character progression and local saves.
 
-### 🕸️ Historical Events
+The event selection includes **Endless Summer**, **Illusion of Control**, **Paint the Town Red**, **Gun for Hire: Day 3** and **Gun for Hire: Day 6**, alongside the other restored events. Their documented milestones were taken from historical screenshots. Where original levels, boosts or reward pools could not be recovered, the game uses identified reconstructions or omits unsupported rewards.
 
-SMU Revival includes **32 historical and reconstructed events**, featuring recovered gameplay from the original game.
+### 🕷️ Characters, Original Suits and Recruiting
 
-Depending on the event, these include:
+- **39 recovered original Gameloft character records**, with restored artwork, names, biographies and abilities where available.
+- Hundreds of recruiting portal entries, including the **RESTORED ORIGINALS** portal.
+- A separate **CUSTOM** portal with nine optional costumes.
+- The starter and regular **Amazing Spider-Man** costumes use their original classic red and blue appearance rather than the unintended Homecoming design.
+- The original wingless body is restored for affected regular costumes, including House of M, Miles Morales, Secret War, Big Time and several others.
+- **Homecoming and Dusk keep their intended web wings**. The Homecoming character is also available in the CUSTOM portal.
+- Corrected shared textures and normal maps for affected original costumes.
 
-- Original event banners and artwork.
-- Recovered objectives and milestone rewards.
-- Historical character boosts where documented.
-- Restored boss encounters, including Red Goblin and Thanos.
-- Progression objectives such as defeating enemies, collecting precision rings, performing combos and travelling distance.
+#### CUSTOM Portal Collection
 
-Not every original event configuration survived the server shutdown. Where necessary, we have reconstructed events using surviving game data, screenshots, archived community records and gameplay footage.
+| Costume | Description |
+| --- | --- |
+| **AMAZING SPIDER-MAN** | 2012 inspired design with bright amber lenses |
+| **AMAZING SPIDER-MAN 2** | 2014 inspired design with bright white lenses |
+| **RAIMI 2002** | Classic film suit adapted from Zuno's community mod |
+| **RAIMI 2002 SYMBIOTE** | Black Raimi suit with white spider emblems |
+| **HOMECOMING SPIDER-MAN** | Original Gameloft Homecoming costume with web wings |
+| **WEB WINGS HOUSE OF M** | Winged variant of House of M |
+| **WEB WINGS MILES MORALES** | Winged variant of Miles Morales |
+| **WEB WINGS SECRET WAR** | Winged variant of Secret War |
+| **WEB WINGS BIG TIME (SONIC)** | Winged variant of Big Time Sonic |
 
-**Reconstructed content is not presented as an exact recovery of the original server configuration.**
+Each of the nine CUSTOM portal entries has an equal recruitment weight. **AMAZING SPIDER-MAN** uses the character slot previously assigned to CUSTOM TASM 1, so existing owners see the updated costume without losing the character. The original Earth-X character remains untouched by the Raimi adaptation.
 
-### 🕷️ Characters and Recruiting
+### ⚡ Character Progression, Fusion and Power Ups
 
-- **39 recovered original Gameloft character records.**
-- Hundreds of recruiting portal entries.
-- A dedicated **RESTORED ORIGINALS** portal.
-- A separate **CUSTOM** portal for additional characters.
-- Restored character artwork, biographies, models and textures.
-- Corrected character names and localization.
-- Recovered original abilities where available.
+- **Team Power correctly updates** from the owned collection using the original Gameloft 5.0 progression values. It no longer remains frozen at 4.1 after the tutorial.
+- **Power ups can be purchased with Vials** again.
+- **Offline fusion works in My Team → Level Up / Fuse.** Spare characters contribute XP, the selected Spider-Man levels up, the fused characters are removed and the displayed Vial cost is deducted.
+- The normal level up animation, collection refresh and save process run after fusion.
+- Fusion is refused without sufficient Vials or a valid selection, and duplicate confirmation cannot charge or consume characters twice.
+- Recruitment, upgrades, synthesis, rank progression and saved collections remain supported.
 
-### 🔧 Other Restoration Work
-
-The project also includes:
+### 🔧 Additional Restorations
 
 - Restored Sandman attack artwork and effects.
-- Bag Man's original appearance.
-- Improvements to event objectives and reward delivery.
-- Save and progression corrections.
-- SMU Revival branding and a visible game version indicator.
-- A welcome message from the development team in your in game Inbox.
-- A few hidden surprises.
+- Restored Bag Man's original appearance.
+- Corrected missing character names and localization issues.
+- Restored and corrected event objective descriptions and historical boosted character information where documented.
+- Improved historical reward grants and progress saving.
+- A welcome letter from the development team in your in game Inbox and a few surprises to discover.
+
+> [!NOTE]
+> Some original events, rewards and leaderboard systems depended on servers that no longer exist. Historical reconstructions are distinguished from recovered Gameloft content. CUSTOM costumes are separate from the original character roster.
 
 ---
 
-## ❤️ Support SMU Revival
+## ❤️ Support Future Development
 
-SMU Revival is developed in our spare time by people who wanted to play Spider-Man Unlimited again.
+SMU Revival is made in our spare time. Researching old game assets, restoring events, testing on devices and fixing bugs all take time, and community bug reports have already shaped several updates.
 
-We are continuing to work on bugs, missing original content, additional events and new characters.
+**If you enjoy the game and want to support more restorations, please consider a donation.** Contributions help us dedicate resources to continued development, testing and future content.
 
-If you enjoy the project and would like to support further development, you can do so through Ko fi.
+**Donations are completely optional, and SMU Revival remains free for everyone.**
 
-**Donations are entirely optional. SMU Revival is free to access.**
-
-[![Support the Project](https://img.shields.io/badge/SUPPORT_THE_PROJECT-KO--FI-FF6433?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/zyphiq)
+[![Support the project](https://img.shields.io/badge/SUPPORT_THE_PROJECT-KO--FI-FF6433?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/zyphiq)
 
 ---
-## 📦 Download SMU Revival
 
-**Get the latest publicly available version here:**
+## 📦 Download
 
-[![Download SMU Revival](https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-D62828?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyphiq/SMU-Revival/releases/latest)
+**[Get the latest public release](https://github.com/Zyphiq/SMU-Revival/releases/latest)**
 
-The GitHub Releases page contains the available installation files.
+Download the IPA and its matching checksum from the latest published GitHub release. Test builds are not public releases and should not be redistributed.
 
-| File | Description |
+| Release asset | Description |
 | --- | --- |
-| **SMU Revival IPA** | Game installation package for iOS |
-| `SHA256.txt` | Checksum used to verify the installation file |
-| Release README or instructions | Installation and update information, when included |
+| `.ipa` | iOS installation package |
+| `SHA256.txt` | Hash used to verify the downloaded IPA |
+| `README.md` or installation notes, if included | Guidance for installing and updating |
 
-**Download the version listed on the Releases page.** A development or test IPA should not be treated as a public release.
+> [!IMPORTANT]
+> **Already have SMU Revival installed? Do not uninstall the app before updating.** Removing it may erase your local save. Use the same Apple ID, signing identity and bundle identifier where possible, and back up your game data before updating.
 
----
-
-## 📱 What You Need
+## 📱 Requirements
 
 - An iPhone or iPad.
 - A Windows PC or Mac.
-- A USB cable to connect your device.
-- An Apple ID for signing the application.
+- A USB cable for your device.
+- An Apple ID you are comfortable using for signing.
 - [Sideloadly](https://sideloadly.io/).
 
 ## 🚀 Installation Guide
 
-> [!IMPORTANT]
-> **Already have SMU Revival installed? Do not uninstall it.**
->
-> Install updates over your existing copy using the same Apple ID, signing identity and bundle identifier whenever possible.
->
-> Deleting the app can erase your locally saved progress. Back up your save before updating if possible.
+### 1. Download the release files
 
-### Step 1: Download the game
+Open [GitHub Releases](https://github.com/Zyphiq/SMU-Revival/releases/latest) and download the latest public `.ipa` and `SHA256.txt`.
 
-Open the [latest GitHub release](https://github.com/Zyphiq/SMU-Revival/releases/latest).
+### 2. Verify the IPA (recommended)
 
-Download the available `.ipa` file and its matching `SHA256.txt`.
+Use the exact filename of the IPA you downloaded.
 
-Save both files somewhere easy to locate.
-
-### Step 2: Verify your download
-
-This step is optional but recommended.
-
-Open PowerShell on Windows or Terminal on macOS in the folder containing your downloaded IPA.
-
-Replace `YOUR_FILE_NAME.ipa` with the exact name of the downloaded file.
-
-**Windows (PowerShell)**
+**Windows PowerShell:**
 
 ```powershell
-Get-FileHash "YOUR_FILE_NAME.ipa" -Algorithm SHA256
+Get-FileHash "YOUR_IPA_FILENAME.ipa" -Algorithm SHA256
 ```
 
-**macOS (Terminal)**
+**macOS Terminal:**
 
 ```bash
-shasum -a 256 "YOUR_FILE_NAME.ipa"
+shasum -a 256 "YOUR_IPA_FILENAME.ipa"
 ```
 
-Compare the result with the checksum listed in `SHA256.txt`.
+Compare the result with `SHA256.txt`. The checksum must match exactly.
 
-The values should match exactly.
+### 3. Install Sideloadly
 
-### Step 3: Install Sideloadly
+Download Sideloadly from its [official website](https://sideloadly.io/). On Windows, follow Sideloadly's instructions for Apple device drivers and, when required, the Apple website versions of iTunes and iCloud rather than their Microsoft Store versions.
 
-Download Sideloadly from its official website:
+### 4. Connect your iPhone
 
-**https://sideloadly.io/**
+Connect the device by USB, unlock it and tap **Trust** if prompted. Confirm that Sideloadly shows your device in the **iDevice** field.
 
-Install the application on your Windows PC or Mac.
+### 5. Select, sign and install the IPA
 
-Windows users may need Apple device drivers and the Apple website versions of iTunes and iCloud, rather than the Microsoft Store versions.
+Drag the downloaded `.ipa` into Sideloadly, enter your Apple ID email in the Apple account field and press **Start**. Complete Apple's authentication prompts through the official Sideloadly workflow.
 
-Follow the instructions provided by Sideloadly.
+Never send your Apple ID password or verification code to anyone in the community.
 
-### Step 4: Connect your iPhone
+When Sideloadly displays **Done**, look for SMU Revival on your iPhone or iPad.
 
-Connect your iPhone or iPad to your computer with a USB cable.
+### 6. Enable Developer Mode or trust the profile if prompted
 
-Unlock the device and select **Trust This Computer** if prompted.
-
-Your device should appear in Sideloadly.
-
-### Step 5: Select the game IPA
-
-Open Sideloadly.
-
-Drag the downloaded SMU Revival `.ipa` file into its window.
-
-Confirm that your iPhone is selected in the **iDevice** field.
-
-### Step 6: Sign and install
-
-Enter your Apple ID email in the **Apple account** field.
-
-Press **Start**.
-
-Follow Sideloadly's authentication instructions and complete any verification requested by Apple.
-
-**Never share your Apple ID password or verification codes with anyone in the SMU Revival community.**
-
-Once Sideloadly displays **Done**, the game should appear on your device.
-
-### Step 7: Enable Developer Mode if required
-
-On iOS 16 or newer, open:
+On iOS 16 and newer, Developer Mode may be required:
 
 `Settings → Privacy & Security → Developer Mode`
 
-Enable Developer Mode if required.
+Your device may restart when enabling it.
 
-Your iPhone may restart and ask you to confirm the setting.
-
-If your device asks you to trust the developer profile, open:
+If asked to trust the signing profile, visit:
 
 `Settings → General → VPN & Device Management`
 
-Select the relevant developer profile and follow the onscreen instructions.
+Choose the relevant developer profile and follow the onscreen instructions.
 
-### Step 8: Start swinging!
+### 7. Play
 
-Launch **SMU Revival**.
+Open SMU Revival. Once the app is installed and authorized, gameplay works offline.
 
-Once installed and authorized, the game can be played offline.
+## 🔄 Updating Without Losing Progress
 
----
+1. **Do not delete the existing app.** Back up your local save if possible.
+2. Download the latest public IPA and confirm its checksum.
+3. Install it over the existing app with the same Apple ID and compatible signing settings.
+4. Open the game and confirm the main menu version label.
+5. Check your character collection, Vials, missions and unlocked content.
 
-## 🔄 Updating From an Older Version
-
-If you already have V1.0.0 or another SMU Revival version installed, follow these precautions:
-
-1. **Do not delete your existing installation.**
-2. Back up your save where possible.
-3. Download the latest publicly released IPA.
-4. Open Sideloadly using the same Apple ID and compatible signing settings.
-5. Install the new IPA over the existing game.
-6. Launch SMU Revival and check your saved collection, currencies and Story Mode progress.
-7. Confirm the version shown in the upper right corner of the main menu.
-
-If your device treats the new installation as a separate application, stop before deleting anything and ask for help.
-
-We recommend preserving a backup of your saved data before major updates.
+If the update installs as a separate application, **do not delete the old app**. Contact community support before making further changes.
 
 ---
 
@@ -338,102 +209,68 @@ We recommend preserving a backup of your saved data before major updates.
 
 | Topic | What to know |
 | --- | --- |
-| **Saved progress** | Progress is stored locally. Removing the app may delete your save. |
-| **App updates** | Keep the same signing identity and bundle identifier where possible. |
-| **7 day signing limit** | Apps signed with a free Apple ID generally need refreshing every 7 days. |
-| **Automatic refresh** | Sideloadly offers refresh features that may help maintain the app signature. |
-| **App limit** | Free Apple IDs generally have a limit of 3 active sideloaded apps. |
-| **Internet connection** | Installation, signing and refreshing may require internet access. Gameplay itself is offline. |
-| **Custom content** | Characters in the CUSTOM portal are separate from recovered original Gameloft characters. |
+| **Saving progress** | Saves are local. Uninstalling can delete them. |
+| **Signing refresh** | A free Apple ID generally requires refreshing sideloaded apps every 7 days. |
+| **Automatic refresh** | Sideloadly offers refresh features, depending on your setup. |
+| **App limit** | A free Apple ID generally allows three active sideloaded apps. |
+| **Internet** | Signing and refreshing can require internet, but gameplay does not. |
+| **Original vs custom** | Recovered Gameloft characters and optional custom suits are listed separately. |
 
----
 ## 🛠️ Troubleshooting
 
 <details>
-<summary><b>The game says “Untrusted Developer”</b></summary>
+<summary><b>“Untrusted Developer” appears</b></summary>
 
-Open:
-
-`Settings → General → VPN & Device Management`
-
-Select your developer profile and follow the trust instructions.
+Open **Settings → General → VPN & Device Management** and trust the appropriate developer profile.
 
 </details>
 
 <details>
-<summary><b>The game closes immediately</b></summary>
+<summary><b>The app closes immediately</b></summary>
 
-Check whether Developer Mode is enabled if your iOS version requires it.
-
-If the game still closes, report the problem with your device model, iOS version and SMU Revival version.
-
-Do not uninstall the game as a first troubleshooting step.
+Check that Developer Mode is enabled if your iOS version requires it. If the issue continues, report your device, iOS version, game version and the exact moment it closes. Do not uninstall as a first troubleshooting step.
 
 </details>
 
 <details>
-<summary><b>Sideloadly cannot detect my iPhone</b></summary>
+<summary><b>Sideloadly does not detect my device</b></summary>
 
-Unlock your device and make sure you have accepted the computer trust prompt.
-
-Try another USB cable or port.
-
-Windows users should also verify that the required Apple device drivers are installed.
+Unlock your phone, accept the Trust prompt, try a different USB cable or port and check your Apple device drivers on Windows.
 
 </details>
 
 <details>
-<summary><b>The game stopped opening after seven days</b></summary>
+<summary><b>Sideloadly reports PackageExtractionFailed</b></summary>
 
-Your signing certificate may have expired.
-
-Refresh the application through Sideloadly using the same signing identity.
-
-**Do not delete the existing installation.**
+Confirm that the IPA checksum matches the release. Free several gigabytes of storage on the iPhone, restart it and retry the installation. Keep the existing game installed.
 
 </details>
 
 <details>
-<summary><b>My Team Power seems incorrect</b></summary>
+<summary><b>The game stopped opening after a week</b></summary>
 
-First confirm which SMU Revival version is installed.
-
-Older versions could leave Team Power frozen at 4.1 after the tutorial.
-
-If your version includes the correction but the number still fails to update after recruiting or levelling a character, report your game version and what happened.
+Your signing certificate may have expired. Refresh the app with the same Apple ID and app identity rather than deleting it.
 
 </details>
 
 <details>
-<summary><b>Some Spider Men no longer have web wings</b></summary>
+<summary><b>Fusion or Team Power is not updating</b></summary>
 
-This is an intentional correction in V1.0.3.
-
-Several regular characters previously inherited wings from a shared model.
-
-Their original wingless appearance has been restored.
-
-Dusk and Homecoming retain their intended wings. Four additional web wings variants are available in the CUSTOM portal.
+Check the version shown on the main menu. For fusion, record the selected Spider-Men, displayed Vial cost, resulting levels and whether the changes persist after restarting. For Team Power, note which character was recruited or upgraded. Share these details privately with support if they contain sensitive save information.
 
 </details>
 
 <details>
-<summary><b>My progress is missing after an update</b></summary>
+<summary><b>Some regular suits no longer have web wings</b></summary>
 
-Do not uninstall either application or overwrite other backups.
-
-Check whether the installation used the same Apple ID and bundle identifier as before.
-
-Contact the community support channel with your installation details.
+This is intentional. Regular costumes that incorrectly used a winged Homecoming body were returned to the original wingless model. Homecoming and Dusk keep their intended wings. Optional winged variants can be recruited in the CUSTOM portal.
 
 </details>
 
 <details>
-<summary><b>I found another bug</b></summary>
+<summary><b>I have another problem</b></summary>
 
-Join our [Discord](https://discord.gg/QVT6n9EQzE) or [Telegram](https://t.me/+7LEkiZu2_TMzYjMx) community and describe what happened.
-
-Screenshots, recordings and reproducible steps are particularly helpful.
+Ask for help in [Discord](https://discord.gg/QVT6n9EQzE) or [Telegram](https://t.me/+7LEkiZu2_TMzYjMx). Include the iPhone model, iOS version, game version and steps to reproduce the issue. Screenshots or screen recordings are helpful.
 
 </details>
 
@@ -441,70 +278,29 @@ Screenshots, recordings and reproducible steps are particularly helpful.
 
 ## 🧪 Known Limitations
 
-SMU Revival is still under development.
+- Some event missions and objectives are reconstructed from surviving screenshots, gameplay recordings and original game data.
+- Missing original portal pools, prizes and leaderboard services limit certain historical events.
+- Some 2015 event objectives are known, but their original levels or boosted characters were not recorded.
+- New builds still require real device testing because emulator checks cannot verify every rendering or installation issue.
 
-Some features of the original online game depended on Gameloft's servers, and not every historical configuration has survived.
+## 💬 Community
 
-Current limitations include:
+Join our [Discord](https://discord.gg/QVT6n9EQzE) or [Telegram](https://t.me/+7LEkiZu2_TMzYjMx) to report bugs, follow development and suggest future restorations.
 
-- Some events use reconstructed missions, objectives or reward ladders.
-- Certain historical portal rewards and leaderboard systems remain unavailable.
-- Some original events have not yet been restored.
-- Newly added content may require further compatibility fixes on different iPhone models and iOS versions.
+For a useful report, include your device model, iOS version, main menu version, what you were doing and what happened. Please do not post Apple ID information or unredacted personal device logs in public channels.
 
-We will continue correcting issues as they are reported and verified.
+## 🙏 Credits
 
----
-
-## 💬 Community and Bug Reports
-
-If you find a bug or would like to follow development, join us:
-
-[![Discord](https://img.shields.io/badge/DISCORD-COMMUNITY_HUB-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/QVT6n9EQzE)
-
-[![Telegram](https://img.shields.io/badge/TELEGRAM-UPDATES-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+7LEkiZu2_TMzYjMx)
-
-When reporting a bug, please include:
-
-- Your iPhone or iPad model.
-- Your iOS version.
-- Your SMU Revival version, displayed in the main menu.
-- A description of what happened.
-- Steps to reproduce the issue, if known.
-- Screenshots or screen recordings, if possible.
-
-Please avoid publicly sharing personal device logs, Apple ID details or other sensitive information.
-
----
-
-## 🔮 Future Development
-
-We are continuing work on:
-
-- Additional original historical events.
-- Missing game content and character restorations.
-- More character and model corrections.
-- Improvements to offline gameplay and progression.
-- Additional optional custom suits.
-- Bug fixes based on community reports.
-
-Future content will be announced when it is ready.
-
----
+- **Gameloft**, original creator of Spider-Man Unlimited.
+- **Zuno**, creator of the community Raimi 2002 suit mod adapted for the CUSTOM portal.
+- The fans who preserved gameplay videos, screenshots and historical event information.
+- Everyone reporting bugs and helping test SMU Revival.
 
 ## ⚖️ Disclaimer
 
-SMU Revival is an unofficial fan restoration project.
+SMU Revival is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by Gameloft, Marvel, Sony or Disney. Spider-Man and associated characters belong to their respective rights holders.
 
-It is not affiliated with, endorsed by or sponsored by Gameloft, Marvel, Sony or Disney.
-
-Spider-Man and related characters belong to their respective rights holders. Spider-Man Unlimited was originally developed by Gameloft.
-
-Recovered original material and new community content are distinguished wherever possible.
-
-Only distribute game files and other material for which you have the necessary permissions.
-
-**SMU Revival is free. Do not pay anyone for access to the project.**
+Only share or redistribute game files, mods, models, images and other material when you have the necessary permissions. Access to SMU Revival is free. Do not pay anyone for the game.
 
 ---
 
@@ -512,9 +308,7 @@ Only distribute game files and other material for which you have the necessary p
 
 ### WITH GREAT POWER COMES GREAT RESPONSIBILITY.
 
-**Thank you to everyone who has downloaded the game, reported bugs and helped us bring it back.**
-
-Happy swinging!
+**Happy swinging!**
 
 *Dev Zyphiq & the SMU Revival Team*
 
