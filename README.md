@@ -2,11 +2,11 @@
 
 # 🕷️ SMU REVIVAL
 
-### SPIDER-MAN UNLIMITED • VERSION 1.0.8
+### SPIDER-MAN UNLIMITED • VERSION 1.0.17
 
 **Welcome back, Webhead!**
 
-[![Version](https://img.shields.io/badge/VERSION-1.0.8-D62828?style=for-the-badge)](https://github.com/Zyphiq/SMU-Revival/releases/latest)
+[![Version](https://img.shields.io/badge/VERSION-1.0.17-D62828?style=for-the-badge)](https://github.com/Zyphiq/SMU-Revival/releases/latest)
 ![Platform](https://img.shields.io/badge/PLATFORM-iOS-181717?style=for-the-badge&logo=apple&logoColor=white)
 ![Offline](https://img.shields.io/badge/GAMEPLAY-OFFLINE-238636?style=for-the-badge)
 ![Price](https://img.shields.io/badge/PRICE-FREE-2563EB?style=for-the-badge)
@@ -26,17 +26,29 @@
 
 Spider-Man Unlimited stopped working when its official servers closed. **SMU Revival** is an unofficial fan restoration that brings its characters, missions and worlds back to iPhone and iPad, with offline gameplay and local saves.
 
-Explore Story Mode, return to Symbiote World and World 2099, recruit your favorite Spider-Men and replay historical events. The project combines surviving Gameloft assets with carefully identified reconstructions and a separate collection of custom costumes.
+Explore Story Mode, return to Symbiote World and World 2099, recruit your favorite Spider-Men and replay historical events. The project combines surviving Gameloft assets with carefully identified reconstructions, plus a separate collection of custom costumes and custom events.
 
 **SMU Revival is free.** You do not need a game account, the original servers, ads or paid purchases to play.
 
-## 🎮 Everything Included in V1.0.8
+## 🎄 What's New in V1.0.17
+
+**The Christmas update is here!** These are the changes since V1.0.8:
+
+- **A Spidey Christmas**, a new custom event. Collect Christmas bells around New York and work your way up to the 4-star Amazing Spider-Man.
+- **Three custom boss events**: Homecoming, Red Goblin Unleashed and Iron Man Showdown.
+- **Battery fix.** A background internet check in the original game kept a processor core busy the whole time you played. It now rests between checks.
+- **Gun for Hire is complete**, with all seven days playable.
+- **A better Events screen**, with Events, Chapters and Custom tabs and a search button.
+- **Two new CUSTOM suits**: Symbiote Amazing Spider-Man 1 and 2.
+- Corrected names and banners for the two Holiday missions.
+
+## 🎮 Everything Included in V1.0.17
 
 <div align="center">
 
-| **39** | **37** | **3** | **9** |
-| :---: | :---: | :---: | :---: |
-| Recovered original character records | Historical and reconstructed events | World 2099 chapters | CUSTOM portal costumes |
+| **39** | **42** | **4** | **3** | **11** |
+| :---: | :---: | :---: | :---: | :---: |
+| Recovered original character records | Historical and reconstructed events | CUSTOM events | World 2099 chapters | CUSTOM portal costumes |
 
 </div>
 
@@ -45,17 +57,32 @@ Explore Story Mode, return to Symbiote World and World 2099, recruit your favori
 - **Story Mode**, including the original campaign missions and power requirements.
 - **Symbiote World**, with restored gameplay, locations and boss encounters.
 - **World 2099**, including all three chapters.
-- **37 historical and reconstructed Events**, with original banners, objectives and milestone rewards wherever recovered.
+- **42 historical and reconstructed Events**, with original banners, objectives and milestone rewards wherever recovered.
+- **4 CUSTOM events** made for SMU Revival, kept in their own tab.
+- An Events screen with **Events, Chapters and Custom tabs** and a **search button**.
 - Returning encounters featuring **Venom, Red Goblin and Thanos**, along with restored enemy models and effects.
 - Offline gameplay, recruiting, ranking up, character progression and local saves.
 
-The event selection includes **Endless Summer**, **Illusion of Control**, **Paint the Town Red**, **Gun for Hire: Day 3** and **Gun for Hire: Day 6**, alongside the other restored events. Their documented milestones were taken from historical screenshots. Where original levels, boosts or reward pools could not be recovered, the game uses identified reconstructions or omits unsupported rewards.
+The event selection includes **Endless Summer**, **Illusion of Control**, **Paint the Town Red** and the full seven-day **Gun for Hire** series, alongside the other restored events. Their documented milestones were taken from historical screenshots and gameplay footage. Where original levels, boosts or reward pools could not be recovered, the game uses identified reconstructions or omits unsupported rewards.
+
+#### CUSTOM Events
+
+These are new events made for SMU Revival. They are not original Gameloft events.
+
+| Event | Objective | Top reward |
+| --- | --- | --- |
+| **A SPIDEY CHRISTMAS** | Collect Christmas bells around New York | 4-star Amazing Spider-Man |
+| **HOMECOMING** | Defeat the Vulture in Oscorp Tower | Homecoming Spider-Man |
+| **RED GOBLIN UNLEASHED** | Defeat a Red Goblin with dark red fire and gas | Red Goblin |
+| **IRON MAN SHOWDOWN** | Beat Iron Man in a test fight over New York | Iron Spider |
+
+The bells and banner in A Spidey Christmas are Gameloft's own Christmas content, found in the game files. Its name, text and rewards are ours.
 
 ### 🕷️ Characters, Original Suits and Recruiting
 
 - **39 recovered original Gameloft character records**, with restored artwork, names, biographies and abilities where available.
 - Hundreds of recruiting portal entries, including the **RESTORED ORIGINALS** portal.
-- A separate **CUSTOM** portal with nine optional costumes.
+- A separate **CUSTOM** portal with eleven optional costumes.
 - The starter and regular **Amazing Spider-Man** costumes use their original classic red and blue appearance rather than the unintended Homecoming design.
 - The original wingless body is restored for affected regular costumes, including House of M, Miles Morales, Secret War, Big Time and several others.
 - **Homecoming and Dusk keep their intended web wings**. The Homecoming character is also available in the CUSTOM portal.
@@ -67,6 +94,8 @@ The event selection includes **Endless Summer**, **Illusion of Control**, **Pain
 | --- | --- |
 | **AMAZING SPIDER-MAN** | 2012 inspired design with bright amber lenses |
 | **AMAZING SPIDER-MAN 2** | 2014 inspired design with bright white lenses |
+| **SYMBIOTE AMAZING SPIDER-MAN** | Black symbiote version of the 2012 inspired suit |
+| **SYMBIOTE AMAZING SPIDER-MAN 2** | Black symbiote version of the 2014 inspired suit |
 | **RAIMI 2002** | Classic film suit adapted from Zuno's community mod |
 | **RAIMI 2002 SYMBIOTE** | Black Raimi suit with white spider emblems |
 | **HOMECOMING SPIDER-MAN** | Original Gameloft Homecoming costume with web wings |
@@ -75,7 +104,7 @@ The event selection includes **Endless Summer**, **Illusion of Control**, **Pain
 | **WEB WINGS SECRET WAR** | Winged variant of Secret War |
 | **WEB WINGS BIG TIME (SONIC)** | Winged variant of Big Time Sonic |
 
-Each of the nine CUSTOM portal entries has an equal recruitment weight. **AMAZING SPIDER-MAN** uses the character slot previously assigned to CUSTOM TASM 1, so existing owners see the updated costume without losing the character. The original Earth-X character remains untouched by the Raimi adaptation.
+Each of the eleven CUSTOM portal entries has an equal recruitment weight. **AMAZING SPIDER-MAN** uses the character slot previously assigned to CUSTOM TASM 1, so existing owners see the updated costume without losing the character. The original Earth-X character remains untouched by the Raimi adaptation.
 
 ### ⚡ Character Progression, Fusion and Power Ups
 
@@ -86,8 +115,9 @@ Each of the nine CUSTOM portal entries has an equal recruitment weight. **AMAZIN
 - Fusion is refused without sufficient Vials or a valid selection, and duplicate confirmation cannot charge or consume characters twice.
 - Recruitment, upgrades, synthesis, rank progression and saved collections remain supported.
 
-### 🔧 Additional Restorations
+### 🔧 Additional Restorations and Fixes
 
+- Fixed a bug in the original game that kept a processor core busy during play, which wasted battery and could make the device warm.
 - Restored Sandman attack artwork and effects.
 - Restored Bag Man's original appearance.
 - Corrected missing character names and localization issues.
@@ -96,7 +126,7 @@ Each of the nine CUSTOM portal entries has an equal recruitment weight. **AMAZIN
 - A welcome letter from the development team in your in game Inbox and a few surprises to discover.
 
 > [!NOTE]
-> Some original events, rewards and leaderboard systems depended on servers that no longer exist. Historical reconstructions are distinguished from recovered Gameloft content. CUSTOM costumes are separate from the original character roster.
+> Some original events, rewards and leaderboard systems depended on servers that no longer exist. Historical reconstructions are distinguished from recovered Gameloft content. CUSTOM costumes and CUSTOM events are separate from the original content.
 
 ---
 
@@ -122,7 +152,7 @@ Download the IPA and its matching checksum from the latest published GitHub rele
 | --- | --- |
 | `.ipa` | iOS installation package |
 | `SHA256.txt` | Hash used to verify the downloaded IPA |
-| `README.md` or installation notes, if included | Guidance for installing and updating |
+| `README.txt` or installation notes, if included | Guidance for installing and updating |
 
 > [!IMPORTANT]
 > **Already have SMU Revival installed? Do not uninstall the app before updating.** Removing it may erase your local save. Use the same Apple ID, signing identity and bundle identifier where possible, and back up your game data before updating.
@@ -214,7 +244,7 @@ If the update installs as a separate application, **do not delete the old app**.
 | **Automatic refresh** | Sideloadly offers refresh features, depending on your setup. |
 | **App limit** | A free Apple ID generally allows three active sideloaded apps. |
 | **Internet** | Signing and refreshing can require internet, but gameplay does not. |
-| **Original vs custom** | Recovered Gameloft characters and optional custom suits are listed separately. |
+| **Original vs custom** | Recovered Gameloft content and our custom suits and events are listed separately. |
 
 ## 🛠️ Troubleshooting
 
@@ -268,6 +298,20 @@ This is intentional. Regular costumes that incorrectly used a winged Homecoming 
 </details>
 
 <details>
+<summary><b>My device gets warm or the battery drains quickly</b></summary>
+
+Check that the main menu says **SMU V1.0.17** or newer, since this version fixes a battery bug. If **Unlock Frame Rate** is on in the game's settings, try turning it off, because it uses more power. If the problem continues, tell us your device, iOS version and roughly how much battery you lose in 20 minutes.
+
+</details>
+
+<details>
+<summary><b>I cannot find an event</b></summary>
+
+Check all three tabs on the Events screen, or use the search button to look it up by name. Symbiote World and World 2099 are under **Chapters**, and events made by our team are under **Custom**.
+
+</details>
+
+<details>
 <summary><b>I have another problem</b></summary>
 
 Ask for help in [Discord](https://discord.gg/QVT6n9EQzE) or [Telegram](https://t.me/+7LEkiZu2_TMzYjMx). Include the iPhone model, iOS version, game version and steps to reproduce the issue. Screenshots or screen recordings are helpful.
@@ -293,6 +337,7 @@ For a useful report, include your device model, iOS version, main menu version, 
 
 - **Gameloft**, original creator of Spider-Man Unlimited.
 - **Zuno**, creator of the community Raimi 2002 suit mod adapted for the CUSTOM portal.
+- **ElevenLabs**, used to generate the Iron Man boss lines with a stock AI voice. It is not a recording or clone of the original actor.
 - The fans who preserved gameplay videos, screenshots and historical event information.
 - Everyone reporting bugs and helping test SMU Revival.
 
